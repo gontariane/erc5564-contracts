@@ -1,6 +1,6 @@
 # ERC5564 Contracts
 
-ERC5564 is the core EIP defining the stealth addresses standards for ethereum.
+ERC5564 is the main ERC defining the stealth addresses standard for ethereum. It recently got included. Let's build on it!
 
 ## Core Contracts
 
@@ -8,7 +8,7 @@ ERC5564 is the core EIP defining the stealth addresses standards for ethereum.
 
 `ERC5564Announcer.sol` - The canonical, shared, announcer contract that announces a stealth address payment. [source code](https://github.com/ScopeLift/stealth-address-erc-contracts/blob/main/src/ERC5564Announcer.sol)
 
-`ERC5564Registry.sol` - Optional (opt-in) registry to register a stealth meta address. [source code](https://github.com/ScopeLift/stealth-address-erc-contracts/blob/main/src/ERC6538Registry.sol)
+`ERC6538Registry.sol` - Optional (opt-in) registry to register a stealth meta address. [source code](https://github.com/ScopeLift/stealth-address-erc-contracts/blob/main/src/ERC6538Registry.sol)
 
 ## Stealthereum
 
